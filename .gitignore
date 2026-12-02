@@ -1,0 +1,74 @@
+# macOS artifacts
+.DS_Store
+.AppleDouble
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+__MACOSX/
+
+# Local environment files and credentials
+.env
+.env.*
+.envrc.local
+secrets.local.*
+credentials.local.*
+credentials.json
+service-account.json
+
+# Private keys and credential bundles
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+id_ecdsa_sk
+id_ed25519_sk
+*.key
+*.pem
+*.p12
+*.pfx
+*.ppk
+
+# Sanitized examples
+!*.example
+!*.sample
+!*.template
+!.env.example.*
+!.env.sample.*
+!.env.template.*
+!*.example.pem
+!*.sample.pem
+!*.template.pem
+!*.example.key
+!*.sample.key
+!*.template.key
+
+# VM bundles, local state, installation media, and virtual disks
+.vagrant/
+*.utm/
+*.vmwarevm/
+*.pvm/
+*.vbox-prev
+*.vmem
+*.vmss
+*.vmsn
+*.iso
+*.img
+*.dmg
+*.ova
+*.vdi
+*.vmdk
+*.vhd
+*.vhdx
+*.qcow
+*.qcow2
+*.hdd
+*.hds
+*.raw
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
