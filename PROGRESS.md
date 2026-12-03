@@ -2,7 +2,7 @@
 
 ## Session 00 — Project Initialization
 
-**Status:** Completed on December 2, 2026. Technical sessions 01–24 have not started.
+**Status:** Completed on December 2, 2026.
 
 ### Complete
 
@@ -15,8 +15,18 @@
 
 ### Lab constraints and deferred checks
 
-The [verified baseline](docs/LAB_ENVIRONMENT.md) records the ARM64 host, 8 GiB of RAM, 17 GiB of available internal storage at inspection, and the external SSD workspace. Docker daemon availability remains unverified. Hypervisors, network simulators, and guest operating systems are pending assessment and selection. VM workloads and network labs remain untested.
+The [verified baseline](docs/LAB_ENVIRONMENT.md) records the ARM64 host, 8 GiB of RAM, 17 GiB of available internal storage at inspection, and the external SSD workspace. At the Session 00 baseline, Docker daemon availability was unverified and lab workloads had yet to be tested. See Session 01 below for the simulator used.
 
 ## Session 01 — Network Fundamentals
+
+**Status:** Learning, labs, and documentation complete. Git handover pending.
+
+- Completed conceptual learning, Packet Tracer Labs A–D, verification, and troubleshooting on the Apple Silicon macOS host. VMware Fusion was available, and all hands-on work took place in Packet Tracer.
+- Passed the learner’s final assessment. Follow-up discussion reinforced unknown unicast flooding and routing lookup before ARP resolution. The lab write-up explains how independent ARP and switch MAC table aging affects forwarding.
+- Documented the [Session 01 labs](projects/01-network-fundamentals/README.md). All four Packet Tracer projects are present. Labs A–D have indexed screenshot evidence, including the Lab D browser recovery.
+- Docker daemon availability remains unverified. VM workloads and guest operating systems remain untested for this session.
+- Commit the feature branch, open a pull request, and merge after review.
+
+## Session 02 — IPv4 & Subnetting
 
 **Status:** Not started. This is the next session in the [approved roadmap](ROADMAP.md).

@@ -23,6 +23,8 @@ Follow the session sequence at a pace guided by the learner’s understanding.
 
 Keep the lab Linux-first and introduce Windows infrastructure later. Select lab tools according to session requirements.
 
+Explain how and why each important concept works. Keep hands-on work efficient with one representative experiment per concept where practical. Avoid repeating proofs once the learner understands and has verified the behavior. Group related verification steps, use focused troubleshooting scenarios, and keep final assessments concise. Write comprehensive, selective technical documentation with diagrams that explain decisions and flows.
+
 ## Repository workflow
 
 - After initialization, use a descriptive feature branch for each technical session. Complete learning and implementation, verify the work, document it, then open a pull request for merge. Use meaningful commit messages.
