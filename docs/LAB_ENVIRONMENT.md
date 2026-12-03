@@ -35,11 +35,15 @@ The learner prepared this directory structure on the external SSD, outside the G
 | Docker CLI | 29.8.2 |
 | Codex CLI | 0.173.0 |
 
-## Capabilities pending assessment
+## Capabilities at the Session 00 baseline
 
 - Docker daemon availability is unverified.
 - Hypervisors, network simulators, and guest operating systems are pending assessment and selection.
 - VM workloads and network labs are untested.
+
+## Session 01 tool use
+
+The learner used Cisco Packet Tracer on the macOS host for the [Network Fundamentals labs](../projects/01-network-fundamentals/README.md). VMware Fusion was available. VM workloads and guest operating systems remain untested in this session.
 
 ## Proposed lab strategy
 
