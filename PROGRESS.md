@@ -19,22 +19,22 @@ The [verified baseline](docs/LAB_ENVIRONMENT.md) records the ARM64 host, 8 GiB o
 
 ## Session 01 — Network Fundamentals
 
-**Status:** Learning, labs, and documentation complete. Git handover pending.
+**Status:** Completed, including Git handover.
 
 - Completed conceptual learning, Packet Tracer Labs A–D, verification, and troubleshooting on the Apple Silicon macOS host. VMware Fusion was available, and all hands-on work took place in Packet Tracer.
 - Passed the learner’s final assessment. Follow-up discussion reinforced unknown unicast flooding and routing lookup before ARP resolution. The lab write-up explains how independent ARP and switch MAC table aging affects forwarding.
 - Documented the [Session 01 labs](projects/01-network-fundamentals/README.md). All four Packet Tracer projects are present. Labs A–D have indexed screenshot evidence, including the Lab D browser recovery.
 - Docker daemon availability remains unverified. VM workloads and guest operating systems remain untested for this session.
-- Commit the feature branch, open a pull request, and merge after review.
+- Squash-merged into `main` as `d3866c0d53c8b9cf1a452e806435b0a13365298a`. [Pull request #1](https://github.com/Chronzon/learning-network-sysadmin/pull/1)
 
 ## Session 02 — IPv4 & Subnetting
 
-**Status:** Documentation prepared for learner review. Git handover pending.
+**Status:** Completed, including Git handover.
 
 - Completed conceptual learning and 3/3 hands-on labs in Cisco Packet Tracer. IPv6 remained conceptual.
 - Passed the final assessment and subsequent conceptual reinforcement. Initial reasoning mistakes were resolved.
-- Prepared the [Session 02 write-up](projects/02-ipv4-subnetting/README.md), three Packet Tracer projects, and [indexed evidence](projects/02-ipv4-subnetting/evidence/INDEX.md) for review.
-- Review the documentation and evidence in the pull request before merging.
+- Published the [Session 02 write-up](projects/02-ipv4-subnetting/README.md), three Packet Tracer projects, and [indexed evidence](projects/02-ipv4-subnetting/evidence/INDEX.md).
+- Squash-merged into `main` as `00a53e5060617a0e3b4927fab1782c1d2010bc09`. [Pull request #2](https://github.com/Chronzon/learning-network-sysadmin/pull/2)
 
 ## Session 03 — Ethernet, MAC Addresses, ARP & Switching
 
