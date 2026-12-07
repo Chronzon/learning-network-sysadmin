@@ -41,9 +41,10 @@ ChatGPT leads tutoring and discussion. The learner owns planning, configuration,
 
 After setup, each technical session uses a descriptive feature branch for learning and implementation, followed by verification, documentation, a pull request, and merge. Use meaningful commit messages.
 
-## Featured lab
+## Featured labs
 
-[Session 01 — Network Fundamentals](projects/01-network-fundamentals/README.md) traces local Ethernet delivery, routed traffic, TCP and HTTP, and service troubleshooting in Cisco Packet Tracer.
+- [Session 01 — Network Fundamentals](projects/01-network-fundamentals/README.md) traces local Ethernet delivery, routed traffic, TCP and HTTP, and service troubleshooting in Cisco Packet Tracer.
+- [Session 02 — IPv4 & Subnetting](projects/02-ipv4-subnetting/README.md) covers subnet boundaries, VLSM implementation, and troubleshooting a mask mismatch.
 
 ## Repository structure
 

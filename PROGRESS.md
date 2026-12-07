@@ -29,4 +29,13 @@ The [verified baseline](docs/LAB_ENVIRONMENT.md) records the ARM64 host, 8 GiB o
 
 ## Session 02 — IPv4 & Subnetting
 
+**Status:** Documentation prepared for learner review. Git handover pending.
+
+- Completed conceptual learning and 3/3 hands-on labs in Cisco Packet Tracer. IPv6 remained conceptual.
+- Passed the final assessment and subsequent conceptual reinforcement. Initial reasoning mistakes were resolved.
+- Prepared the [Session 02 write-up](projects/02-ipv4-subnetting/README.md), three Packet Tracer projects, and [indexed evidence](projects/02-ipv4-subnetting/evidence/INDEX.md) for review.
+- Review the documentation and evidence in the pull request before merging.
+
+## Session 03 — Ethernet, MAC Addresses, ARP & Switching
+
 **Status:** Not started. This is the next session in the [approved roadmap](ROADMAP.md).
